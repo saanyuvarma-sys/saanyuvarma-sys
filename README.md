@@ -1,79 +1,92 @@
-# 👋 Hey, I'm Saan Yuvarma
-
-### 💻 ECE & VLSI Enthusiast | Embedded Systems & AI Developer
-
-*Learn continuously, build consistently, and improve with every project.*
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&width=520&lines=ECE+Student+%7C+VLSI+%26+RTL+Design;Embedded+Systems+%26+DSP+Builder;Exploring+AI%2C+IoT+%26+Web+Tools)](https://git.io/typing-svg)
+<h1 align="center">✨ Hey there, I'm Saan Yuvarma! 🌸</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding animation" />
+  <strong>💻 ECE & VLSI Girl | Embedded Systems & AI Enthusiast | Aspiring Chip & Software Designer 🎀</strong><br/>
+  <em>✨ Learn with curiosity, build with heart, and glow up with every project. 💖</em>
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F472B6&center=true&vCenter=true&width=560&lines=Girls+in+VLSI+%26+RTL+Design+%E2%9C%A8;Embedded+Systems+%26+DSP+Builder+%F0%9F%8C%B8;Coding%2C+Coffee+%26+Circuit+Simulations+%F0%9F%92%96" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="380" alt="Cute coding vibes" />
 </p>
 
 ---
 
-## 🚀 About Me
+## 🌸 About Me
 
-I'm an Electronics and Communication Engineering (ECE) student passionate about hardware-software co-design, VLSI, and intelligent systems. I'm exploring **RTL & ASIC design**, **digital signal processing**, and **AI-powered applications** while strengthening my programming fundamentals in **Verilog, SystemVerilog, C, and Python**.
+Hi! I'm an Electronics and Communication Engineering (ECE) student who loves blending **hardware precision** with **creative software**. Whether I'm writing **Verilog & SystemVerilog** for digital chips, experimenting with **embedded sensors & DSP**, or building **AI & web tools** in **Python, C, and HTML/CSS**, I love turning tricky engineering ideas into projects that actually work (and look cute doing it ✨).
 
-I enjoy building hands-on engineering projects—from 4-bit ALUs, ASIC protocol stimulators, and IoT chip designs to embedded movement monitors, interactive circuit simulators, and healthcare AI tools. Through continuous experimentation, I aim to turn complex hardware and software ideas into practical solutions.
-
----
-
-## 🎯 Interests
-
-- ⚡ **VLSI, RTL & ASIC Design**
-- 🔌 **Embedded Systems & IoT Hardware**
-- 📡 **Digital Signal Processing (DSP)**
-- 🤖 **AI-Powered Applications**
-- 🌐 **Interactive Web & Simulation Tools**
-- 💡 **Data Structures & Problem Solving**
+From 4-bit ALUs, UART protocol stimulators, and IoT chip controllers to healthcare AI navigators and interactive circuit labs, I'm always excited to learn, experiment, and ship new things! 🦋
 
 ---
 
-## 📚 Currently Learning
+## 🎀 Interests
 
-- 🔧 **Verilog & SystemVerilog**
-- 🧠 **VLSI & IoT Chip Architecture**
+- 💖 **VLSI, RTL & ASIC Design**
+- 🌸 **Embedded Systems & Smart IoT Hardware**
+- ✨ **Digital Signal Processing (DSP)**
+- 🤖 **AI-Powered Apps & Civic Tech**
+- 🎨 **Interactive Web & Circuit Simulation Tools**
+- 🧩 **Data Structures & Creative Problem Solving**
+
+---
+
+## 📚 Currently Learning & Leveling Up
+
+- ⚡ **Verilog & SystemVerilog**
+- 🔌 **VLSI & IoT Chip Architecture**
 - 💻 **C & Data Structures**
 - 🐍 **Python & Applied AI**
-- 🌐 **HTML / CSS / Web Development**
+- 🌐 **HTML / CSS / Aesthetic UI Design**
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Verilog](https://img.shields.io/badge/Verilog-0F172A?style=for-the-badge&logo=systemverilog&logoColor=38BDF8)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1E293B?style=for-the-badge&logo=systemverilog&logoColor=60A5FA)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Verilog-F472B6?style=for-the-badge&logo=systemverilog&logoColor=white" />
+  <img src="https://img.shields.io/badge/SystemVerilog-EC4899?style=for-the-badge&logo=systemverilog&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-C084FC?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-A855F7?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-FB7185?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-F43F5E?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-FDA4AF?style=for-the-badge&logo=git&logoColor=111827" />
+  <img src="https://img.shields.io/badge/GitHub-1F2937?style=for-the-badge&logo=github&logoColor=F9A8D4" />
+</p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="320" alt="Cat typing on laptop" />
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="300" alt="Cute cat typing on laptop" />
 </p>
 
 ---
 
-## 🎯 My Goal
+## 🌟 My Goal
 
-To become a skilled hardware-and-software engineer who combines deep VLSI and embedded systems knowledge with creative problem-solving to build impactful, real-world technology.
-
----
-
-## 💬 Philosophy
-
-> *Learn continuously, build consistently, and improve with every project.*
+To grow into a confident, creative hardware-and-software engineer—designing smart chips, embedded prototypes, and thoughtful software that make everyday life easier and brighter. ✨
 
 ---
 
-## 🤝 Let's Connect
+## 💭 Philosophy
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saanyuvarma-sys)
+> *“Learn with curiosity, build with heart, and glow up with every project.”* 🌸
 
 ---
 
-⭐ **Thanks for stopping by! Feel free to explore my repositories.** ⭐
+## 💌 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/saanyuvarma-sys">
+    <img src="https://img.shields.io/badge/GitHub-F472B6?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  💖 <strong>Thanks for visiting my little corner of GitHub! Feel free to star & explore my repositories.</strong> ✨🌸
+</p>
