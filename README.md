@@ -1,31 +1,31 @@
-<h1 align="center">✨ Hey there, I'm Saan Yuvarma! 🌸</h1>
+<h1 align="center">🌸✨ Hey there, I'm Saan Yuvarma! 🎀💖</h1>
 
 <p align="center">
-  <strong>💻 ECE & VLSI Girl | Embedded Systems & AI Enthusiast | Aspiring Chip & Software Designer 🎀</strong><br/>
-  <em>✨ Learn with curiosity, build with heart, and glow up with every project. 💖</em>
+  <strong>💻 ECE & VLSI Girl | Embedded Systems & AI Enthusiast | Aspiring Chip & Software Designer 🌸</strong><br/>
+  <em>✨ Learn gently, build with heart, and sparkle with every project. 💖</em>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F472B6&center=true&vCenter=true&width=560&lines=Girls+in+VLSI+%26+RTL+Design+%E2%9C%A8;Embedded+Systems+%26+DSP+Builder+%F0%9F%8C%B8;Coding%2C+Coffee+%26+Circuit+Simulations+%F0%9F%92%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F472B6&center=true&vCenter=true&width=560&lines=Hi+bestie!+Welcome+to+my+GitHub+%F0%9F%8C%B8;VLSI+%26+RTL+Design+%7C+Embedded+%26+AI+%E2%9C%A8;Iced+coffee%2C+cute+UI+%26+clean+waveforms+%F0%9F%92%96" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="380" alt="Cute coding vibes" />
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="280" alt="Cute anime coding girl" />
 </p>
 
 ---
 
 ## 🌸 About Me
 
-Hi! I'm an Electronics and Communication Engineering (ECE) student who loves blending **hardware precision** with **creative software**. Whether I'm writing **Verilog & SystemVerilog** for digital chips, experimenting with **embedded sensors & DSP**, or building **AI & web tools** in **Python, C, and HTML/CSS**, I love turning tricky engineering ideas into projects that actually work (and look cute doing it ✨).
+Hi! I'm an Electronics and Communication Engineering (ECE) student who loves bringing together **hardware precision** and **sweet, thoughtful software**. Whether I'm writing **Verilog & SystemVerilog** for digital chips, experimenting with **embedded sensors & DSP**, or building **AI & web tools** in **Python, C, and HTML/CSS**, I love turning tricky engineering ideas into projects that feel polished, helpful, and cute. ✨
 
-From 4-bit ALUs, UART protocol stimulators, and IoT chip controllers to healthcare AI navigators and interactive circuit labs, I'm always excited to learn, experiment, and ship new things! 🦋
+From 4-bit ALUs, UART protocol stimulators, and IoT chip controllers to healthcare AI helpers and interactive circuit labs, I'm always excited to learn, experiment, and grow with every line of code! 🦋💖
 
 ---
 
-## 🎀 Interests
+## 🎀 Things I Love Building
 
 - 💖 **VLSI, RTL & ASIC Design**
 - 🌸 **Embedded Systems & Smart IoT Hardware**
@@ -33,8 +33,6 @@ From 4-bit ALUs, UART protocol stimulators, and IoT chip controllers to healthca
 - 🤖 **AI-Powered Apps & Civic Tech**
 - 🎨 **Interactive Web & Circuit Simulation Tools**
 - 🧩 **Data Structures & Creative Problem Solving**
-
----
 
 ## 📚 Currently Learning & Leveling Up
 
@@ -46,7 +44,7 @@ From 4-bit ALUs, UART protocol stimulators, and IoT chip controllers to healthca
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ My Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Verilog-F472B6?style=for-the-badge&logo=systemverilog&logoColor=white" />
@@ -60,22 +58,18 @@ From 4-bit ALUs, UART protocol stimulators, and IoT chip controllers to healthca
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="300" alt="Cute cat typing on laptop" />
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="290" alt="Cute cat typing on laptop" />
 </p>
 
 ---
 
 ## 🌟 My Goal
 
-To grow into a confident, creative hardware-and-software engineer—designing smart chips, embedded prototypes, and thoughtful software that make everyday life easier and brighter. ✨
+To become a confident, creative hardware-and-software engineer—designing smart chips, embedded prototypes, and kind, useful software that makes everyday life brighter. ✨🌸
 
----
+## 💭 My Little Philosophy
 
-## 💭 Philosophy
-
-> *“Learn with curiosity, build with heart, and glow up with every project.”* 🌸
-
----
+> *“Learn with curiosity, build with heart, and glow up with every project.”* 💖
 
 ## 💌 Let's Connect
 
@@ -85,8 +79,6 @@ To grow into a confident, creative hardware-and-software engineer—designing sm
   </a>
 </p>
 
----
-
 <p align="center">
-  💖 <strong>Thanks for visiting my little corner of GitHub! Feel free to star & explore my repositories.</strong> ✨🌸
+  🌸 <strong>Thanks for stopping by my little corner of GitHub! Feel free to star & explore my repositories.</strong> 💖✨
 </p>
