@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="280" alt="Cute anime coding girl" />
+  <img src="https://media.giphy.com/media/7xYX78HvC5d3PCuIry/giphy.gif" width="280" alt="Cute lofi girl coding" />
 </p>
 
 ---
@@ -58,7 +58,7 @@ From 4-bit ALUs, UART protocol stimulators, and IoT chip controllers to healthca
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="290" alt="Cute cat typing on laptop" />
+  <img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" width="290" alt="Happy coding celebration" />
 </p>
 
 ---
