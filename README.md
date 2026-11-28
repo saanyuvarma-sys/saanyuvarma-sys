@@ -1,4 +1,4 @@
-<h1 align="center">Saanyu Varma</h1>
+<h1 align="center">⚡ Saanyu Varma</h1>
 
 <p align="center">
   <strong>Aspiring VLSI &amp; RTL Design Engineer</strong><br/>
@@ -15,9 +15,13 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/7xYX78HvC5d3PCuIry/giphy.gif" width="280" alt="Coding animation" />
+</p>
+
 ---
 
-## About Me
+## 👋 About Me
 
 I'm an **Electronics and Communication Engineering** student passionate about understanding how digital systems work at the hardware level.
 
@@ -27,7 +31,7 @@ I believe strong engineering comes from understanding the fundamentals, experime
 
 ---
 
-## Technical Focus
+## ⚡ Technical Focus
 
 - **Digital Design:** Logic Design, Combinational & Sequential Circuits, FSMs
 - **RTL Development:** Verilog HDL, RTL Modelling
@@ -37,7 +41,7 @@ I believe strong engineering comes from understanding the fundamentals, experime
 
 ---
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 
 | Domain | Technologies |
 | --- | --- |
@@ -58,9 +62,13 @@ I believe strong engineering comes from understanding the fundamentals, experime
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/7xYX78HvC5d3PCuIry/giphy.gif" width="280" alt="Coding animation" />
+</p>
+
 ---
 
-## Selected Projects
+## 📌 Selected Projects
 
 ### 01. UART Receiver — ASIC Protocol Stimulator
 [Repository →](https://github.com/saanyuvarma-sys/asic-protocol-stimulator)
@@ -85,7 +93,7 @@ I believe strong engineering comes from understanding the fundamentals, experime
 
 ---
 
-## Current Learning
+## 📚 Current Learning
 
 - Advanced Verilog and SystemVerilog
 - RTL Design and Verification Methodologies
@@ -95,7 +103,7 @@ I believe strong engineering comes from understanding the fundamentals, experime
 
 ---
 
-## Professional Interests
+## 🎯 Professional Interests
 
 Interested in **internship opportunities** and practical learning experiences in:
 
@@ -109,7 +117,7 @@ Interested in **internship opportunities** and practical learning experiences in
 
 ---
 
-## Connect
+## 🔗 Connect
 
 - **LinkedIn:** [Saanyu Varma](https://www.linkedin.com/in/saanyu-varma-401735381/)
 - **GitHub:** [saanyuvarma-sys](https://github.com/saanyuvarma-sys)
