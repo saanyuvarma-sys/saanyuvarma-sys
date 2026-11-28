@@ -1,4 +1,4 @@
-<h1 align="center">🌸✨ Hey there, I'm Saan Yuvarma! 🎀💖</h1>
+<h1 align="center">🌸✨ Hey there, I'm SaanYu varma! 🎀💖</h1>
 
 <p align="center">
   <strong>💻 ECE & VLSI Girl | Embedded Systems & AI Enthusiast | Aspiring Chip & Software Designer 🌸</strong><br/>
