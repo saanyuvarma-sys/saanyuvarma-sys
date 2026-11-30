@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=Saanyu%20Varma&fontSize=44&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Aspiring%20VLSI%20%26%20RTL%20Design%20Engineer%20%7C%20Space%20%26%20Silicon&descAlignY=60&descSize=16" width="100%" alt="Saanyu Varma Cosmic Banner" />
+  <img src="./banner.svg" width="100%" alt="Saanyu Varma Cosmic Banner" />
 </p>
 
 <p align="center">
