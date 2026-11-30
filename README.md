@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Saanyu Varma Cosmic Banner" />
+  <img src="./banner.png" width="100%" alt="Saanyu Varma Cosmic Banner" />
 </p>
 
 <p align="center">
