@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Saanyu Varma Cosmic Banner" />
-</p>
+<h1 align="center">🚀✨ Saanyu Varma 🌌</h1>
 
 <p align="center">
   <strong>🛰️ Aspiring VLSI &amp; RTL Design Engineer 🪐</strong><br/>
@@ -25,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/7xYX78HvC5d3PCuIry/giphy.gif" width="280" alt="Coding animation" />
+  <img src="https://media.giphy.com/media/wOR94QhwxXdmGJIVEg/giphy.gif" width="280" alt="Girl hardware engineer working on electronics" />
 </p>
 
 ---
