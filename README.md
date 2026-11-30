@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/wOR94QhwxXdmGJIVEg/giphy.gif" width="280" alt="Girl hardware engineer working on electronics" />
+  <img src="./character.gif" width="300" alt="Girl VLSI engineer working on microchips" />
 </p>
 
 ---
