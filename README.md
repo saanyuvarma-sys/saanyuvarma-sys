@@ -13,7 +13,7 @@ Electronics &amp; Communication Engineering | Digital Design | RTL Development
 
 <br/>
 
-<img src="https://media.giphy.com/media/DFvpF9mwA01Ik/giphy.gif" width="320" alt="Microchip and digital hardware visualization" />
+<img src="./hardware.gif" width="560" alt="Microchip and digital hardware visualization" />
 
 </div>
 
