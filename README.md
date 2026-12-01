@@ -1,33 +1,33 @@
 <div align="center">
 
-# 👋 Saanyu Varma
+# 🏹 Saanyu Varma
 
-⚡ **Aspiring VLSI &amp; RTL Design Engineer**  
-Electronics &amp; Communication Engineering | Digital Design | RTL Development
+🎯 **Aspiring VLSI &amp; RTL Design Engineer**  
+🌲 Electronics &amp; Communication Engineering | Digital Design | RTL Development
 
 *Turning curiosity about digital systems into practical hardware design.*
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C805&center=true&vCenter=true&width=540&lines=Digital+Logic+%E2%86%92+RTL+%E2%86%92+Simulation+Waveforms;Verilog+%7C+SystemVerilog+%7C+ASIC+Design+Flow;ECE+Student+%E2%80%A2+Hardware+%26+Embedded+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=D4AF37&center=true&vCenter=true&width=560&lines=Digital+Logic+%E2%86%92+RTL+%E2%86%92+Simulation+Waveforms+%F0%9F%8E%AF;Verilog+%7C+SystemVerilog+%7C+ASIC+Design+Flow+%F0%9F%8F%B9;ECE+Student+%E2%80%A2+Precision+Hardware+Design+%F0%9F%8C%B2" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="./hardware.gif?v=2" width="560" alt="Microchip and digital hardware visualization" />
+<img src="./robinhood.gif" width="580" alt="Robin Hood themed VLSI engineering banner" />
 
 </div>
 
 ---
 
-## 🧑‍💻 About
+## 🏹 About
 
 I am an **Electronics and Communication Engineering** student focused on understanding how digital systems operate at the hardware level.
 
-My work centers on the path from **digital logic to RTL implementation** — designing hardware modules, developing self-checking testbenches, analyzing simulation waveforms, and evaluating how architectural decisions impact timing, area, and power.
+My work centers on the path from **digital logic to RTL implementation** — designing modules, developing self-checking testbenches, analyzing simulation waveforms, and evaluating how architectural decisions impact timing, area, and power.
 
 ---
 
-## ⚡ Technical Focus
+## 🎯 Technical Focus
 
 - **Digital Design:** Logic Design, Combinational &amp; Sequential Circuits, Finite State Machines (FSMs)
 - **RTL Development:** Verilog HDL, RTL Modeling
@@ -37,24 +37,24 @@ My work centers on the path from **digital logic to RTL implementation** — des
 
 ---
 
-## 🛠️ Tools &amp; Technologies
+## 🛡️ Tools &amp; Technologies
 
 <div align="center">
 
-![Verilog](https://img.shields.io/badge/Verilog-0B0E11?style=for-the-badge&logocolor=00C805)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-111827?style=for-the-badge)
-![Icarus Verilog](https://img.shields.io/badge/Icarus%20Verilog-00C805?style=for-the-badge)
-![EDA Playground](https://img.shields.io/badge/EDA%20Playground-059669?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS%20Code-10B981?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-047857?style=for-the-badge&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1F2937?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-0B0E11?style=for-the-badge&logo=github&logocolor=00C805)
+![Verilog](https://img.shields.io/badge/Verilog-1B4332?style=for-the-badge&logoColor=D4AF37)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-2D6A4F?style=for-the-badge)
+![Icarus Verilog](https://img.shields.io/badge/Icarus%20Verilog-B45309?style=for-the-badge)
+![EDA Playground](https://img.shields.io/badge/EDA%20Playground-40916C?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS%20Code-1B4332?style=for-the-badge&logo=visualstudiocode&logoColor=D4AF37)
+![Arduino](https://img.shields.io/badge/Arduino-2D6A4F?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-92400E?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=D4AF37)
 
 </div>
 
 ---
 
-## 📂 Selected Projects
+## 🌲 Selected Projects
 
 - 🔌 **[UART Receiver — ASIC Protocol Stimulator](https://github.com/saanyuvarma-sys/asic-protocol-stimulator)**  
   FSM-based UART receiver implemented in Verilog HDL with simulation verification for valid byte reception and framing-error detection.
@@ -67,7 +67,7 @@ My work centers on the path from **digital logic to RTL implementation** — des
 
 ---
 
-## 📚 Currently Exploring
+## 📜 Currently Exploring
 
 - Advanced Verilog and SystemVerilog
 - RTL Design and Verification Methodologies
@@ -77,7 +77,7 @@ My work centers on the path from **digital logic to RTL implementation** — des
 
 ---
 
-## 🎯 Objective
+## 🏆 Objective
 
 Seeking internship opportunities and hands-on engineering experience in **RTL Design**, **Digital Design**, **ASIC Design**, **Design Verification**, and **FPGA Development** to deepen my foundation in semiconductor engineering.
 
@@ -87,7 +87,7 @@ Seeking internship opportunities and hands-on engineering experience in **RTL De
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saanyu%20Varma-00C805?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saanyu-varma-401735381/)
-[![GitHub](https://img.shields.io/badge/GitHub-saanyuvarma--sys-0B0E11?style=for-the-badge&logo=github&logocolor=00C805)](https://github.com/saanyuvarma-sys)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saanyu%20Varma-1B4332?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/saanyu-varma-401735381/)
+[![GitHub](https://img.shields.io/badge/GitHub-saanyuvarma--sys-B45309?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saanyuvarma-sys)
 
 </div>
