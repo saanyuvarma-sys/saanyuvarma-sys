@@ -1,146 +1,83 @@
-<h1 align="center">✨ Saanyu Varma </h1>
+# 👋 Hey, I'm Saanyu Varma
+
+### 💻 Aspiring VLSI & RTL Design Engineer | ECE Student
+
+*Turning curiosity about digital systems into practical hardware design.*
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&width=560&lines=Digital+Logic+%E2%86%92+RTL+%E2%86%92+Simulation+Waveforms;Verilog+%7C+SystemVerilog+%7C+ASIC+Design+Flow;ECE+Student+%E2%80%A2+Hardware+%26+Embedded+Systems)](https://readme-typing-svg.demolab.com)
 
 <p align="center">
-  <strong>Aspiring VLSI &amp; RTL Design Engineer 🪐</strong><br/>
-  ⚡ Electronics &amp; Communication Engineering • 🔌 Digital Design • 💻 RTL Development<br/>
-  <em> Turning curiosity about digital systems into practical hardware design. </em>
-</p>
-
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+VLSI+%26+RTL+Design+Engineer+%F0%9F%9A%80;Digital+Logic+%E2%86%92+RTL+%E2%86%92+Waveforms+%F0%9F%AA%90;Verilog+%7C+SystemVerilog+%7C+ASIC+Design+Flow+%E2%9C%A8;Exploring+IoT%2C+DSP+%26+Embedded+Systems+%F0%9F%9B%B0%EF%B8%8F" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/saanyu-varma-401735381/">
-    <img src="https://img.shields.io/badge/LinkedIn-Saanyu%20Varma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/saanyuvarma-sys">
-    <img src="https://img.shields.io/badge/GitHub-saanyuvarma--sys-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=saanyuvarma-sys&label=Profile%20Views&color=0369A1&style=for-the-badge" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img src="./character.gif" width="300" alt="Girl VLSI engineer working on microchips" />
+  <img src="./character.gif" width="300" alt="Saanyu Varma — VLSI & Hardware Engineer" />
 </p>
 
 ---
 
-## 📌About Me 
+## 🚀 About Me
 
- I'm an **Electronics and Communication Engineering** student passionate about understanding how digital systems work at the hardware level.
+I'm an **Electronics and Communication Engineering** student passionate about understanding how digital systems work at the hardware level.
 
-⚡ My interest lies in the journey from **digital logic to RTL implementation** — designing modules, developing testbenches, analysing simulation waveforms, and understanding how hardware decisions influence functionality and performance.
-
-I believe strong engineering comes from understanding the fundamentals, experimenting with real designs, and continuously improving through implementation.
+My interest lies in the journey from **digital logic to RTL implementation** — designing modules, developing testbenches, analysing simulation waveforms, and understanding how hardware decisions influence functionality and performance.
 
 ---
 
-## ⚡ Technical Focus 🪐
+## ⚡ Technical Focus
 
-- 🧩 **Digital Design:** Logic Design, Combinational &amp; Sequential Circuits, FSMs
-- 💻 **RTL Development:** Verilog HDL, RTL Modelling
-- 🧪 **Verification:** Testbench Development, Functional Simulation, Debugging
-- 🔬 **VLSI Fundamentals:** ASIC Design Flow, Timing, Area &amp; Power Concepts
-- 🛸 **Exploring:** SystemVerilog, Design Verification and FPGA Development
-
----
-
-## 🛸 Tools &amp; Technologies 🌌
-
-| Domain | Technologies |
-| --- | --- |
-| ☄️ **HDL** | Verilog, SystemVerilog *(learning)* |
-| 📡 **Simulation** | Icarus Verilog, EPWave |
-| 💻 **Development** | EDA Playground, VS Code |
-| 🌌 **Version Control** | Git, GitHub |
-| 🔌 **Hardware** | Arduino, Digital Electronics |
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Verilog-0F172A?style=for-the-badge&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/SystemVerilog-1E293B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Icarus%20Verilog-0F766E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/EDA%20Playground-0369A1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/VS%20Code-1D4ED8?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-0E7490?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-312E81?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-</p>
+- **Digital Design:** Logic Design, Combinational & Sequential Circuits, FSMs
+- **RTL Development:** Verilog HDL, RTL Modelling
+- **Verification:** Testbench Development, Functional Simulation, Debugging
+- **VLSI Fundamentals:** ASIC Design Flow, Timing, Area & Power Concepts
+- **Exploring:** SystemVerilog, Design Verification & FPGA Development
 
 ---
 
-## 📊 GitHub Galaxy Stats 
+## 🛠️ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saanyuvarma-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saanyuvarma-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" height="165" alt="Top Languages" />
-  <img src="https://streak-stats.demolab.com/?user=saanyuvarma-sys&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
-</p>
-
----
-
-## Selected Projects 
-
-### 01. 🔌 UART Receiver — ASIC Protocol Stimulator
-> 🔗 [Repository →](https://github.com/saanyuvarma-sys/asic-protocol-stimulator)
-
-- ⚡ Implemented a UART receiver using Verilog HDL.
-- 🧩 Developed an FSM-based architecture.
-- 🧪 Verified data reception through simulation.
-- 🔍 Tested valid data and framing-error conditions.
-
-### 02. 📡 VLSI IoT Chip Design
-> 🔗 [Repository →](https://github.com/saanyuvarma-sys/VLSI-IoT-Chip-Design)
-
-- 🛠️ Developed RTL-based digital design modules.
-- 💻 Worked on Verilog implementation and testbench development.
-- 📈 Analysed functional simulation and waveforms.
-
-### 03. 🔧 CircuitVerse Studio
-> 🔗 [Repository →](https://github.com/saanyuvarma-sys/CircuitVerse-Studio)
-
-- 🌐 Developing a digital electronics learning platform.
-- ✨ Exploring ways to make circuit concepts more accessible through interactive learning.
+![Verilog](https://img.shields.io/badge/Verilog-0F172A?style=for-the-badge&logoColor=38BDF8)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1E293B?style=for-the-badge)
+![Icarus Verilog](https://img.shields.io/badge/Icarus%20Verilog-0F766E?style=for-the-badge)
+![EDA Playground](https://img.shields.io/badge/EDA%20Playground-0369A1?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS%20Code-1D4ED8?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-0E7490?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-334155?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)
 
 ---
 
-## 🌠 Current Learning ☄️
+## 📂 Selected Projects
 
-- ⚡ Advanced Verilog and SystemVerilog
-- 🛰️ RTL Design and Verification Methodologies
-- 🪐ASIC Design and Implementation Flow
-- 📊Timing Analysis and PPA Fundamentals
--  Digital Hardware Architecture
+- **🔌 [UART Receiver — ASIC Protocol Stimulator](https://github.com/saanyuvarma-sys/asic-protocol-stimulator)** — FSM-based UART receiver in Verilog HDL with simulation verification for valid data and framing-error detection.
+- **📡 [VLSI IoT Chip Design](https://github.com/saanyuvarma-sys/VLSI-IoT-Chip-Design)** — RTL-based IoT sensor controller modules with Verilog testbenches and waveform analysis.
+- **🔧 [CircuitVerse Studio](https://github.com/saanyuvarma-sys/CircuitVerse-Studio)** — Interactive digital electronics learning platform making circuit simulation accessible.
 
 ---
 
-## 🔭 Professional Interests 🌟
+## 📚 Currently Learning
 
-Interested in **internship opportunities** and practical learning experiences in:
-
-- 🚀 **RTL Design**
-- 🔌 **Digital Design**
-- 🧩 **ASIC Design**
-- 🧪 **Design Verification**
-- 🛰️ **FPGA Development**
-
-> *🌠 My goal is to strengthen my understanding of semiconductor design through meaningful projects, technical collaboration, and hands-on engineering experience.* ✨
+- Advanced Verilog & SystemVerilog
+- RTL Design & Verification Methodologies
+- ASIC Design & Implementation Flow
+- Timing Analysis & PPA Fundamentals
+- Digital Hardware Architecture
 
 ---
 
-## 📡 Connect 🌌
+## 🎯 My Goal
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/saanyu-varma-401735381/">
-    <img src="https://img.shields.io/badge/LinkedIn-Saanyu%20Varma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/saanyuvarma-sys">
-    <img src="https://img.shields.io/badge/GitHub-saanyuvarma--sys-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  </a>
-</p>
+To strengthen my understanding of semiconductor design through meaningful projects, technical collaboration, and hands-on engineering experience in **RTL Design, ASIC Design, Verification, and FPGA Development**.
 
-<p align="center">
-   <strong>Thanks for visiting my corner of the GitHub galaxy!</strong> ✨
-</p>
+---
+
+## 💬 Philosophy
+
+> *Strong engineering comes from understanding the fundamentals, experimenting with real designs, and continuously improving through implementation.*
+
+---
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saanyu-varma-401735381/)
+[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/saanyuvarma-sys)
+
+---
+
+⭐ **Thanks for stopping by! Feel free to explore my repositories.** ⭐
