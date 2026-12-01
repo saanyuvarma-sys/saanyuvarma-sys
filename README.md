@@ -1,9 +1,9 @@
-<h1 align="center">🚀✨ Saanyu Varma 🌌</h1>
+<h1 align="center">✨ Saanyu Varma </h1>
 
 <p align="center">
-  <strong>🛰️ Aspiring VLSI &amp; RTL Design Engineer 🪐</strong><br/>
+  <strong>Aspiring VLSI &amp; RTL Design Engineer 🪐</strong><br/>
   ⚡ Electronics &amp; Communication Engineering • 🔌 Digital Design • 💻 RTL Development<br/>
-  <em>🌠 Turning curiosity about digital systems into practical hardware design. ✨</em>
+  <em> Turning curiosity about digital systems into practical hardware design. </em>
 </p>
 
 <p align="center">
@@ -28,13 +28,13 @@
 
 ---
 
-## 🛰️ About Me ✨
+## 📌About Me 
 
-🌌 I'm an **Electronics and Communication Engineering** student passionate about understanding how digital systems work at the hardware level.
+ I'm an **Electronics and Communication Engineering** student passionate about understanding how digital systems work at the hardware level.
 
 ⚡ My interest lies in the journey from **digital logic to RTL implementation** — designing modules, developing testbenches, analysing simulation waveforms, and understanding how hardware decisions influence functionality and performance.
 
-🚀 I believe strong engineering comes from understanding the fundamentals, experimenting with real designs, and continuously improving through implementation.
+I believe strong engineering comes from understanding the fundamentals, experimenting with real designs, and continuously improving through implementation.
 
 ---
 
@@ -71,7 +71,7 @@
 
 ---
 
-## 📊 GitHub Galaxy Stats 🌌
+## 📊 GitHub Galaxy Stats 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=saanyuvarma-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" height="165" alt="GitHub Stats" />
@@ -81,7 +81,7 @@
 
 ---
 
-## 🪐 Selected Projects 🚀
+## Selected Projects 
 
 ### 01. 🔌 UART Receiver — ASIC Protocol Stimulator
 > 🔗 [Repository →](https://github.com/saanyuvarma-sys/asic-protocol-stimulator)
@@ -110,9 +110,9 @@
 
 - ⚡ Advanced Verilog and SystemVerilog
 - 🛰️ RTL Design and Verification Methodologies
-- 🪐 ASIC Design and Implementation Flow
-- 📊 Timing Analysis and PPA Fundamentals
-- 🌌 Digital Hardware Architecture
+- 🪐ASIC Design and Implementation Flow
+- 📊Timing Analysis and PPA Fundamentals
+-  Digital Hardware Architecture
 
 ---
 
@@ -142,5 +142,5 @@ Interested in **internship opportunities** and practical learning experiences in
 </p>
 
 <p align="center">
-  ⭐ <strong>Thanks for visiting my corner of the GitHub galaxy!</strong> 🌌🚀✨
+   <strong>Thanks for visiting my corner of the GitHub galaxy!</strong> ✨
 </p>
