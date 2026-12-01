@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🟢 Saanyu Varma
+# Saanyu Varma
 
 ⚡ **Aspiring VLSI &amp; RTL Design Engineer**  
 Electronics &amp; Communication Engineering | Digital Design | RTL Architecture
