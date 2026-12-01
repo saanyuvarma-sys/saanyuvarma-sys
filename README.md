@@ -1,8 +1,8 @@
 <div align="center">
 
-# Saanyu Varma
+# 👋 Saanyu Varma
 
-**Aspiring VLSI &amp; RTL Design Engineer**  
+⚡ **Aspiring VLSI &amp; RTL Design Engineer**  
 Electronics &amp; Communication Engineering | Digital Design | RTL Development
 
 *Turning curiosity about digital systems into practical hardware design.*
@@ -19,7 +19,7 @@ Electronics &amp; Communication Engineering | Digital Design | RTL Development
 
 ---
 
-## About
+## 🧑‍💻 About
 
 I am an **Electronics and Communication Engineering** student focused on understanding how digital systems operate at the hardware level.
 
@@ -27,7 +27,7 @@ My work centers on the path from **digital logic to RTL implementation** — des
 
 ---
 
-## Technical Focus
+## ⚡ Technical Focus
 
 - **Digital Design:** Logic Design, Combinational &amp; Sequential Circuits, Finite State Machines (FSMs)
 - **RTL Development:** Verilog HDL, RTL Modeling
@@ -37,7 +37,7 @@ My work centers on the path from **digital logic to RTL implementation** — des
 
 ---
 
-## Tools &amp; Technologies
+## 🛠️ Tools &amp; Technologies
 
 <div align="center">
 
@@ -54,20 +54,20 @@ My work centers on the path from **digital logic to RTL implementation** — des
 
 ---
 
-## Selected Projects
+## 📂 Selected Projects
 
-- **[UART Receiver — ASIC Protocol Stimulator](https://github.com/saanyuvarma-sys/asic-protocol-stimulator)**  
+- 🔌 **[UART Receiver — ASIC Protocol Stimulator](https://github.com/saanyuvarma-sys/asic-protocol-stimulator)**  
   FSM-based UART receiver implemented in Verilog HDL with simulation verification for valid byte reception and framing-error detection.
 
-- **[VLSI IoT Chip Design](https://github.com/saanyuvarma-sys/VLSI-IoT-Chip-Design)**  
+- 📡 **[VLSI IoT Chip Design](https://github.com/saanyuvarma-sys/VLSI-IoT-Chip-Design)**  
   RTL-based IoT sensor controller modules with Verilog testbench verification and waveform analysis.
 
-- **[CircuitVerse Studio](https://github.com/saanyuvarma-sys/CircuitVerse-Studio)**  
+- 🔧 **[CircuitVerse Studio](https://github.com/saanyuvarma-sys/CircuitVerse-Studio)**  
   Interactive digital electronics learning platform built to make circuit design and simulation accessible.
 
 ---
 
-## Currently Exploring
+## 📚 Currently Exploring
 
 - Advanced Verilog and SystemVerilog
 - RTL Design and Verification Methodologies
@@ -77,13 +77,13 @@ My work centers on the path from **digital logic to RTL implementation** — des
 
 ---
 
-## Objective
+## 🎯 Objective
 
 Seeking internship opportunities and hands-on engineering experience in **RTL Design**, **Digital Design**, **ASIC Design**, **Design Verification**, and **FPGA Development** to deepen my foundation in semiconductor engineering.
 
 ---
 
-## Connect
+## 🤝 Connect
 
 <div align="center">
 
